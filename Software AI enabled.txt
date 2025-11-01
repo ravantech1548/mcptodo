@@ -1,0 +1,15 @@
+Software AI enabled
+ - decision consult with model (Learnt)
+
+LLM - huge large neural
+
+Agents
+ - program Uses model for decision,
+ - Autonomous
+ - acts on behalf of entity eg non AI Agenst open search prompt tail, shift logs..confluent
+
+AI agents- 
+
+
+
+
